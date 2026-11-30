@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "orcid": "0000-0002-8437-2180",
   "n_orcid": 77,
-  "n_openalex": 113
+  "n_openalex": 112
  },
  "publications": [
   {
@@ -734,7 +734,7 @@
    "issue": "12",
    "pages": "1953–1953",
    "oa_url": "https://www.mdpi.com/2073-4409/11/12/1953/pdf?version=1655717410",
-   "cited_by": 5,
+   "cited_by": 6,
    "openalex": "https://openalex.org/W4283013446",
    "source": "orcid+openalex"
   },
@@ -789,7 +789,7 @@
    "issue": "4",
    "pages": "43–43",
    "oa_url": "https://www.mdpi.com/2410-3888/6/4/43/pdf?version=1632391705",
-   "cited_by": 10,
+   "cited_by": 9,
    "openalex": "https://openalex.org/W3201533128",
    "source": "orcid+openalex"
   },
@@ -835,7 +835,7 @@
    "issue": null,
    "pages": "e10962–e10962",
    "oa_url": "https://doi.org/10.7717/peerj.10962",
-   "cited_by": 38,
+   "cited_by": 37,
    "openalex": "https://openalex.org/W3131976787",
    "source": "orcid+openalex"
   },
@@ -1074,7 +1074,7 @@
    "issue": "1",
    "pages": "8518–8518",
    "oa_url": "https://www.nature.com/articles/s41598-019-44881-1.pdf",
-   "cited_by": 46,
+   "cited_by": 45,
    "openalex": "https://openalex.org/W2955653742",
    "source": "orcid+openalex"
   },
@@ -1097,7 +1097,7 @@
    "issue": null,
    "pages": "e6893–e6893",
    "oa_url": "https://doi.org/10.7717/peerj.6893",
-   "cited_by": 35,
+   "cited_by": 33,
    "openalex": "https://openalex.org/W2944207369",
    "source": "orcid+openalex"
   },
@@ -1141,11 +1141,11 @@
     "Kanapol Jutamanee",
     "Ekaphan Kraichak"
    ],
-   "volume": null,
-   "issue": null,
+   "volume": "53",
+   "issue": "1",
    "pages": null,
    "oa_url": "https://li01.tci-thaijo.org/index.php/anres/article/download/251653/172119",
-   "cited_by": 12,
+   "cited_by": 9,
    "openalex": "https://openalex.org/W4239218633",
    "source": "orcid+openalex"
   },
@@ -1218,7 +1218,7 @@
    "issue": null,
    "pages": null,
    "oa_url": null,
-   "cited_by": 87,
+   "cited_by": 82,
    "openalex": "https://openalex.org/W2891455473",
    "source": "orcid+openalex"
   },
@@ -1238,7 +1238,7 @@
    "issue": "8",
    "pages": "e01174–e01174",
    "oa_url": "https://bsapubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aps3.1174",
-   "cited_by": 14,
+   "cited_by": 15,
    "openalex": "https://openalex.org/W2888461860",
    "source": "orcid+openalex"
   },
@@ -1282,7 +1282,7 @@
    "issue": "1",
    "pages": "101–117",
    "oa_url": null,
-   "cited_by": 126,
+   "cited_by": 123,
    "openalex": "https://openalex.org/W2607504164",
    "source": "orcid+openalex"
   },
@@ -1350,7 +1350,7 @@
    "issue": null,
    "pages": "1–91",
    "oa_url": "https://mycokeys.pensoft.net/article/12666/download/pdf/",
-   "cited_by": 50,
+   "cited_by": 49,
    "openalex": "https://openalex.org/W2621628547",
    "source": "orcid+openalex"
   },
@@ -1442,7 +1442,7 @@
    "issue": "4",
    "pages": "868–884",
    "oa_url": null,
-   "cited_by": 25,
+   "cited_by": 24,
    "openalex": "https://openalex.org/W2519279217",
    "source": "orcid+openalex"
   },
@@ -1471,7 +1471,7 @@
    "issue": "1",
    "pages": "293–304",
    "oa_url": null,
-   "cited_by": 108,
+   "cited_by": 109,
    "openalex": "https://openalex.org/W2209081250",
    "source": "orcid+openalex"
   },
@@ -1494,7 +1494,7 @@
    "issue": "5",
    "pages": "335–342",
    "oa_url": null,
-   "cited_by": 9,
+   "cited_by": 8,
    "openalex": "https://openalex.org/W2605930997",
    "source": "orcid+openalex"
   },
@@ -1517,7 +1517,7 @@
    "issue": "1",
    "pages": "10028–10028",
    "oa_url": "https://www.nature.com/articles/srep10028.pdf",
-   "cited_by": 68,
+   "cited_by": 65,
    "openalex": "https://openalex.org/W2399794575",
    "source": "orcid+openalex"
   },
@@ -1561,7 +1561,7 @@
    "issue": "14",
    "pages": "3779–3797",
    "oa_url": null,
-   "cited_by": 138,
+   "cited_by": 140,
    "openalex": "https://openalex.org/W1829157666",
    "source": "orcid+openalex"
   },
@@ -1591,7 +1591,7 @@
    "issue": "3",
    "pages": "447–458",
    "oa_url": null,
-   "cited_by": 53,
+   "cited_by": 54,
    "openalex": "https://openalex.org/W342357771",
    "source": "orcid+openalex"
   },
@@ -1636,7 +1636,7 @@
    "issue": "12",
    "pages": null,
    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.3732/apps.1400081",
-   "cited_by": 13,
+   "cited_by": 14,
    "openalex": "https://openalex.org/W2063749663",
    "source": "orcid+openalex"
   },
@@ -1655,7 +1655,7 @@
    "issue": "4",
    "pages": "407–414",
    "oa_url": "https://doi.org/10.13102/sociobiology.v61i4.407-414",
-   "cited_by": 13,
+   "cited_by": 14,
    "openalex": "https://openalex.org/W1994912269",
    "source": "orcid+openalex"
   },
@@ -1701,7 +1701,7 @@
     "Marizeth Groenewald",
     "M. Grube",
     "Marieka Gryzenhout",
-    "C. Gueidan",
+    "Cécile Gueidan",
     "Liang‐Dong Guo",
     "Sarah Hambleton",
     "Richard C. Hamelin",
@@ -1723,7 +1723,7 @@
     "Peter M. Letcher",
     "Kare Liimatainen",
     "Jian‐Kui Liu",
-    "D. Jean Lodge",
+    "Deborah Jean Lodge",
     "Janet Jennifer Luangsa-ard",
     "Helge Thorsten Lumbsch",
     "Sajeewa S. N. Maharachchikumbura",
@@ -1771,7 +1771,7 @@
    "issue": "0",
    "pages": "bau061–bau061",
    "oa_url": "https://academic.oup.com/database/article-pdf/doi/10.1093/database/bau061/17472787/bau061.pdf",
-   "cited_by": 539,
+   "cited_by": 468,
    "openalex": "https://openalex.org/W1993679825",
    "source": "orcid+openalex"
   },
@@ -1837,7 +1837,7 @@
    "issue": "1",
    "pages": null,
    "oa_url": null,
-   "cited_by": 42,
+   "cited_by": 41,
    "openalex": "https://openalex.org/W2128432476",
    "source": "orcid+openalex"
   },
@@ -1871,7 +1871,7 @@
     "Eimy Rivas Plata",
     "Wanaruk Saipunkaew",
     "Harrie J. M. Sipman",
-    "JUTARAT SUTJARITTURAKAN",
+    "Jutarat Sutjaritturakan",
     "Dries Van den Broeck",
     "Matt von Konrat",
     "Gothamie Weerakoon",
@@ -1910,7 +1910,7 @@
    "issue": "1",
    "pages": null,
    "oa_url": null,
-   "cited_by": 34,
+   "cited_by": 33,
    "openalex": "https://openalex.org/W2142830941",
    "source": "orcid+openalex"
   },
@@ -1952,7 +1952,7 @@
    "issue": "6",
    "pages": "466–474",
    "oa_url": null,
-   "cited_by": 20,
+   "cited_by": 19,
    "openalex": "https://openalex.org/W2098531537",
    "source": "orcid+openalex"
   },
@@ -1969,7 +1969,7 @@
    "issue": "9",
    "pages": "1436–1444",
    "oa_url": null,
-   "cited_by": 31,
+   "cited_by": 32,
    "openalex": "https://openalex.org/W2119309942",
    "source": "orcid+openalex"
   },
@@ -2004,7 +2004,7 @@
    "issue": "6",
    "pages": "2411–2429",
    "oa_url": "https://doi.org/10.1111/nph.19772",
-   "cited_by": 103,
+   "cited_by": 106,
    "openalex": "https://openalex.org/W4395460720",
    "source": "openalex"
   },
@@ -2085,53 +2085,6 @@
    "source": "openalex"
   },
   {
-   "title": "Genome-wide sequence divergence of satellite DNA could underlie meiotic failure in male hybrids of bighead catfish and North African catfish (Clarias, Clariidae)",
-   "year": 2024,
-   "venue": "Genomics",
-   "doi": "10.1016/j.ygeno.2024.110868",
-   "type": "article",
-   "authors": [
-    "Artem Lisachov",
-    "Thitipong Panthum",
-    "Dmitrij Dedukh",
-    "Worapong Singchat",
-    "Syed Farhan Ahmad",
-    "Pish Wattanadilokchatkun",
-    "Thanyapat Thong",
-    "Phanitada Srikampa",
-    "Kantika Noito",
-    "Ryan Rasoarahona",
-    "Ekaphan Kraichak",
-    "Narongrit Muangmai",
-    "Satid Chatchaiphan",
-    "Kednapat Sriphairoj",
-    "Sittichai Hatachote",
-    "Aingorn Chaiyes",
-    "Chatchawan Jantasuriyarat",
-    "Sahabhop Dokkaew",
-    "Visarut Chailertlit",
-    "‪Warong Suksavate",
-    "Jumaporn Sonongbua",
-    "Jiraboon Prasanpan",
-    "Sunchai Payungporn",
-    "Kyudong Han",
-    "Agostinho Antunes",
-    "Prapansak Srisapoome",
-    "Akihiko Koga",
-    "Prateep Duengkae",
-    "Uthairat Na‐Nakorn",
-    "Yoichi Matsuda",
-    "Kornsorn Srikulnath"
-   ],
-   "volume": "116",
-   "issue": "4",
-   "pages": "110868–110868",
-   "oa_url": "https://doi.org/10.1016/j.ygeno.2024.110868",
-   "cited_by": 14,
-   "openalex": "https://openalex.org/W4398785625",
-   "source": "openalex"
-  },
-  {
    "title": "Variety-specific responses to climatic and edaphic factors in cassava productivity",
    "year": 2025,
    "venue": "Frontiers in Agronomy",
@@ -2150,7 +2103,7 @@
    "issue": null,
    "pages": "1476033",
    "oa_url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2025.1476033/pdf",
-   "cited_by": 14,
+   "cited_by": 13,
    "openalex": "https://openalex.org/W4408135165",
    "source": "openalex"
   },
@@ -2200,6 +2153,53 @@
    "oa_url": "https://genominfo.org/upload/pdf/gi-23038.pdf",
    "cited_by": 15,
    "openalex": "https://openalex.org/W4387112057",
+   "source": "openalex"
+  },
+  {
+   "title": "Genome-wide sequence divergence of satellite DNA could underlie meiotic failure in male hybrids of bighead catfish and North African catfish (Clarias, Clariidae)",
+   "year": 2024,
+   "venue": "Genomics",
+   "doi": "10.1016/j.ygeno.2024.110868",
+   "type": "article",
+   "authors": [
+    "Artem Lisachov",
+    "Thitipong Panthum",
+    "Dmitrij Dedukh",
+    "Worapong Singchat",
+    "Syed Farhan Ahmad",
+    "Pish Wattanadilokchatkun",
+    "Thanyapat Thong",
+    "Phanitada Srikampa",
+    "Kantika Noito",
+    "Ryan Rasoarahona",
+    "Ekaphan Kraichak",
+    "Narongrit Muangmai",
+    "Satid Chatchaiphan",
+    "Kednapat Sriphairoj",
+    "Sittichai Hatachote",
+    "Aingorn Chaiyes",
+    "Chatchawan Jantasuriyarat",
+    "Sahabhop Dokkaew",
+    "Visarut Chailertlit",
+    "‪Warong Suksavate",
+    "Jumaporn Sonongbua",
+    "Jiraboon Prasanpan",
+    "Sunchai Payungporn",
+    "Kyudong Han",
+    "Agostinho Antunes",
+    "Prapansak Srisapoome",
+    "Akihiko Koga",
+    "Prateep Duengkae",
+    "Uthairat Na‐Nakorn",
+    "Yoichi Matsuda",
+    "Kornsorn Srikulnath"
+   ],
+   "volume": "116",
+   "issue": "4",
+   "pages": "110868–110868",
+   "oa_url": "https://doi.org/10.1016/j.ygeno.2024.110868",
+   "cited_by": 14,
+   "openalex": "https://openalex.org/W4398785625",
    "source": "openalex"
   },
   {
@@ -2476,43 +2476,22 @@
    "source": "openalex"
   },
   {
-   "title": "Integrative approaches to a revision of the liverwort in genus Aneura (Aneuraceae, Marchantiophyta) from Thailand",
-   "year": 2023,
-   "venue": "PeerJ",
-   "doi": "10.7717/peerj.16284",
+   "title": "Habitat associations of macrolichens on a boreal island in the Bay of Fundy, New Brunswick, Canada",
+   "year": 2009,
+   "venue": "The Bryologist",
+   "doi": "10.1639/0007-2745-112.4.762",
    "type": "article",
    "authors": [
-    "Nopparat Anantaprayoon",
-    "Passorn Wonnapinij",
-    "Ekaphan Kraichak"
-   ],
-   "volume": "11",
-   "issue": null,
-   "pages": "e16284–e16284",
-   "oa_url": "https://peerj.com/articles/16284.pdf",
-   "cited_by": 2,
-   "openalex": "https://openalex.org/W4387905110",
-   "source": "openalex"
-  },
-  {
-   "title": "Time‐dependence of forage quality for large herbivores in seasonally dry tropical forests, Western Thailand",
-   "year": 2025,
-   "venue": "Journal of Wildlife Management",
-   "doi": "10.1002/jwmg.70135",
-   "type": "article",
-   "authors": [
-    "Andaman Chankhao",
-    "Phongthorn Kongmun",
     "Ekaphan Kraichak",
-    "Sangsan Phumsathan",
-    "Nantachai Pongpattananurak"
+    "Ralph Pope",
+    "Nathaniel T. Wheelwright"
    ],
-   "volume": "90",
-   "issue": "1",
-   "pages": "e70135",
-   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jwmg.70135",
-   "cited_by": 2,
-   "openalex": "https://openalex.org/W4415882382",
+   "volume": "112",
+   "issue": "4",
+   "pages": "762–772",
+   "oa_url": null,
+   "cited_by": 7,
+   "openalex": "https://openalex.org/W2043718437",
    "source": "openalex"
   },
   {
@@ -2538,6 +2517,25 @@
    "oa_url": "https://www.mdpi.com/1424-2818/13/10/501/pdf?version=1634795962",
    "cited_by": 6,
    "openalex": "https://openalex.org/W3205629355",
+   "source": "openalex"
+  },
+  {
+   "title": "Integrative approaches to a revision of the liverwort in genus Aneura (Aneuraceae, Marchantiophyta) from Thailand",
+   "year": 2023,
+   "venue": "PeerJ",
+   "doi": "10.7717/peerj.16284",
+   "type": "article",
+   "authors": [
+    "Nopparat Anantaprayoon",
+    "Passorn Wonnapinij",
+    "Ekaphan Kraichak"
+   ],
+   "volume": "11",
+   "issue": null,
+   "pages": "e16284–e16284",
+   "oa_url": "https://peerj.com/articles/16284.pdf",
+   "cited_by": 2,
+   "openalex": "https://openalex.org/W4387905110",
    "source": "openalex"
   },
   {
@@ -2592,22 +2590,24 @@
    "source": "openalex"
   },
   {
-   "title": "Habitat associations of macrolichens on a boreal island in the Bay of Fundy, New Brunswick, Canada",
-   "year": 2009,
-   "venue": "The Bryologist",
-   "doi": "10.1639/0007-2745-112.4.762",
+   "title": "Time‐dependence of forage quality for large herbivores in seasonally dry tropical forests, Western Thailand",
+   "year": 2025,
+   "venue": "Journal of Wildlife Management",
+   "doi": "10.1002/jwmg.70135",
    "type": "article",
    "authors": [
+    "Andaman Chankhao",
+    "Phongthorn Kongmun",
     "Ekaphan Kraichak",
-    "Ralph Pope",
-    "Nathaniel T. Wheelwright"
+    "Sangsan Phumsathan",
+    "Nantachai Pongpattananurak"
    ],
-   "volume": "112",
-   "issue": "4",
-   "pages": "762–772",
-   "oa_url": null,
-   "cited_by": 7,
-   "openalex": "https://openalex.org/W2043718437",
+   "volume": "90",
+   "issue": "1",
+   "pages": "e70135",
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jwmg.70135",
+   "cited_by": 2,
+   "openalex": "https://openalex.org/W4415882382",
    "source": "openalex"
   },
   {
@@ -2751,8 +2751,8 @@
     "Krajana Thainchom",
     "Chama Inson"
    ],
-   "volume": null,
-   "issue": null,
+   "volume": "40",
+   "issue": "3",
    "pages": null,
    "oa_url": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/261348/179029",
    "cited_by": 0,
