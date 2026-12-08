@@ -96,7 +96,7 @@ Current research
 
 ::: {.person}
 ::: {.avatar}
-![](images/people/now.jpg)
+![](images/people/now.png)
 :::
 ::: {}
 ### Achiraya Promjina (Now)
