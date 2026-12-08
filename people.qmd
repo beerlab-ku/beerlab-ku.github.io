@@ -94,6 +94,21 @@ Current research
 :::
 :::
 
+::: {.person}
+::: {.avatar}
+![](images/people/now.jpg)
+:::
+::: {}
+### Achiraya Promjina (Now)
+Expertise
+: Bryology, Lichenology
+
+Current research
+: Diversity of *Trentapohlia* photobionts in tropical lichens
+
+:::
+:::
+
 ## Undergraduate Students
 
 ::: {.person}
@@ -129,16 +144,6 @@ Current research
 :::
 :::
 
-::: {.person}
-::: {.avatar}
-AI
-:::
-::: {}
-### Anuphat Inliang (Time)
-Current research
-: Effects of Drought Stress on Stomatal Density in Seedlings of Eleven Tree Species
-:::
-:::
 
 ## Alumni
 
@@ -160,7 +165,19 @@ Expertise
 Project
 : An integrative perspective into the endemic diversity of *Maerua siamensis*
 
+:::
+:::
 
+### Class of 2026
+
+::: {.person}
+::: {.avatar}
+AI
+:::
+::: {}
+### Anuphat Inliang (Time)
+Current research
+: Effects of Drought Stress on Stomatal Density in Seedlings of Eleven Tree Species
 :::
 :::
 
