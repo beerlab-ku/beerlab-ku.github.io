@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "orcid": "0000-0002-8437-2180",
   "n_orcid": 78,
-  "n_openalex": 114
+  "n_openalex": 113
  },
  "publications": [
   {
@@ -90,7 +90,7 @@
    "issue": null,
    "pages": "103991–103991",
    "oa_url": null,
-   "cited_by": 1,
+   "cited_by": 2,
    "openalex": "https://openalex.org/W7119870934",
    "source": "orcid+openalex"
   },
@@ -196,7 +196,7 @@
    "issue": null,
    "pages": "59–75",
    "oa_url": "https://doi.org/10.3897/phytokeys.261.157609",
-   "cited_by": 0,
+   "cited_by": 1,
    "openalex": "https://openalex.org/W4413023068",
    "source": "orcid+openalex"
   },
@@ -312,7 +312,7 @@
    "issue": "11",
    "pages": null,
    "oa_url": "https://smujo.id/biodiv/article/download/19249/8153",
-   "cited_by": 0,
+   "cited_by": 1,
    "openalex": "https://openalex.org/W4407243847",
    "source": "orcid+openalex"
   },
@@ -340,7 +340,7 @@
    "issue": "11",
    "pages": "1439",
    "oa_url": "https://doi.org/10.3390/genes15111439",
-   "cited_by": 10,
+   "cited_by": 9,
    "openalex": "https://openalex.org/W4404141932",
    "source": "orcid+openalex"
   },
@@ -434,7 +434,7 @@
    "issue": "2",
    "pages": "125",
    "oa_url": "https://www.mdpi.com/1424-2818/16/2/125/pdf?version=1707991925",
-   "cited_by": 7,
+   "cited_by": 8,
    "openalex": "https://openalex.org/W4391837264",
    "source": "orcid+openalex"
   },
@@ -547,8 +547,8 @@
    "issue": null,
    "pages": null,
    "oa_url": "https://www.preprints.org/manuscript/202311.0569/v1/download",
-   "cited_by": 1,
-   "openalex": "https://openalex.org/W4388510310",
+   "cited_by": 2,
+   "openalex": "https://openalex.org/W7204891905",
    "source": "orcid+openalex"
   },
   {
@@ -662,7 +662,7 @@
    "issue": "4",
    "pages": "725",
    "oa_url": "https://www.mdpi.com/1999-4907/14/4/725/pdf?version=1680340000",
-   "cited_by": 8,
+   "cited_by": 9,
    "openalex": "https://openalex.org/W4362579675",
    "source": "orcid+openalex"
   },
@@ -681,7 +681,7 @@
    "volume": "222",
    "issue": null,
    "pages": "27–47",
-   "oa_url": "https://doi.org/10.3897/phytokeys.222.98990",
+   "oa_url": "https://phytokeys.pensoft.net/article/98990/download/pdf/",
    "cited_by": 2,
    "openalex": "https://openalex.org/W4327930524",
    "source": "orcid+openalex"
@@ -833,7 +833,7 @@
    "issue": null,
    "pages": "562856–562856",
    "oa_url": "https://www.frontiersin.org/articles/10.3389/fgene.2020.562856/pdf",
-   "cited_by": 42,
+   "cited_by": 36,
    "openalex": "https://openalex.org/W3119887886",
    "source": "orcid+openalex"
   },
@@ -908,7 +908,7 @@
    "issue": null,
    "pages": "737005–737005",
    "oa_url": null,
-   "cited_by": 40,
+   "cited_by": 34,
    "openalex": "https://openalex.org/W3170010958",
    "source": "orcid+openalex"
   },
@@ -1091,7 +1091,7 @@
    "issue": "1",
    "pages": "8518–8518",
    "oa_url": "https://www.nature.com/articles/s41598-019-44881-1.pdf",
-   "cited_by": 46,
+   "cited_by": 38,
    "openalex": "https://openalex.org/W2955653742",
    "source": "orcid+openalex"
   },
@@ -1160,7 +1160,7 @@
    ],
    "volume": "53",
    "issue": "1",
-   "pages": null,
+   "pages": "44–48",
    "oa_url": "https://li01.tci-thaijo.org/index.php/anres/article/download/251653/172119",
    "cited_by": 9,
    "openalex": "https://openalex.org/W4239218633",
@@ -1233,9 +1233,9 @@
    ],
    "volume": null,
    "issue": null,
-   "pages": null,
+   "pages": "233–249",
    "oa_url": null,
-   "cited_by": 83,
+   "cited_by": 84,
    "openalex": "https://openalex.org/W2891455473",
    "source": "orcid+openalex"
   },
@@ -1255,7 +1255,7 @@
    "issue": "8",
    "pages": "e01174–e01174",
    "oa_url": "https://bsapubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aps3.1174",
-   "cited_by": 15,
+   "cited_by": 10,
    "openalex": "https://openalex.org/W2888461860",
    "source": "orcid+openalex"
   },
@@ -1299,7 +1299,7 @@
    "issue": "1",
    "pages": "101–117",
    "oa_url": null,
-   "cited_by": 124,
+   "cited_by": 125,
    "openalex": "https://openalex.org/W2607504164",
    "source": "orcid+openalex"
   },
@@ -1367,7 +1367,7 @@
    "issue": null,
    "pages": "1–91",
    "oa_url": "https://mycokeys.pensoft.net/article/12666/download/pdf/",
-   "cited_by": 49,
+   "cited_by": 48,
    "openalex": "https://openalex.org/W2621628547",
    "source": "orcid+openalex"
   },
@@ -1389,7 +1389,7 @@
    ],
    "volume": "319",
    "issue": "1",
-   "pages": null,
+   "pages": "56–70",
    "oa_url": null,
    "cited_by": 7,
    "openalex": "https://openalex.org/W2751628139",
@@ -1415,7 +1415,7 @@
    "issue": null,
    "pages": "261–274",
    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S1055790316300227",
-   "cited_by": 60,
+   "cited_by": 54,
    "openalex": "https://openalex.org/W2306353990",
    "source": "orcid+openalex"
   },
@@ -1459,7 +1459,7 @@
    "issue": "4",
    "pages": "868–884",
    "oa_url": null,
-   "cited_by": 24,
+   "cited_by": 25,
    "openalex": "https://openalex.org/W2519279217",
    "source": "orcid+openalex"
   },
@@ -1511,7 +1511,7 @@
    "issue": "5",
    "pages": "335–342",
    "oa_url": null,
-   "cited_by": 9,
+   "cited_by": 10,
    "openalex": "https://openalex.org/W2605930997",
    "source": "orcid+openalex"
   },
@@ -1534,7 +1534,7 @@
    "issue": "1",
    "pages": "10028–10028",
    "oa_url": "https://www.nature.com/articles/srep10028.pdf",
-   "cited_by": 65,
+   "cited_by": 64,
    "openalex": "https://openalex.org/W2399794575",
    "source": "orcid+openalex"
   },
@@ -1553,7 +1553,7 @@
    "issue": "7",
    "pages": "597–606",
    "oa_url": null,
-   "cited_by": 14,
+   "cited_by": 13,
    "openalex": "https://openalex.org/W2294367329",
    "source": "orcid+openalex"
   },
@@ -1578,7 +1578,7 @@
    "issue": "14",
    "pages": "3779–3797",
    "oa_url": null,
-   "cited_by": 140,
+   "cited_by": 134,
    "openalex": "https://openalex.org/W1829157666",
    "source": "orcid+openalex"
   },
@@ -1788,7 +1788,7 @@
    "issue": "0",
    "pages": "bau061–bau061",
    "oa_url": "https://academic.oup.com/database/article-pdf/doi/10.1093/database/bau061/17472787/bau061.pdf",
-   "cited_by": 470,
+   "cited_by": 454,
    "openalex": "https://openalex.org/W1993679825",
    "source": "orcid+openalex"
   },
@@ -1852,7 +1852,7 @@
    ],
    "volume": "189",
    "issue": "1",
-   "pages": null,
+   "pages": "39–51",
    "oa_url": null,
    "cited_by": 41,
    "openalex": "https://openalex.org/W2128432476",
@@ -1896,7 +1896,7 @@
    ],
    "volume": "189",
    "issue": "1",
-   "pages": null,
+   "pages": "7–38",
    "oa_url": null,
    "cited_by": 91,
    "openalex": "https://openalex.org/W2148096021",
@@ -1925,7 +1925,7 @@
    ],
    "volume": "189",
    "issue": "1",
-   "pages": null,
+   "pages": "52–81",
    "oa_url": null,
    "cited_by": 33,
    "openalex": "https://openalex.org/W2142830941",
@@ -1947,7 +1947,7 @@
    ],
    "volume": "189",
    "issue": "1",
-   "pages": null,
+   "pages": "204–231",
    "oa_url": null,
    "cited_by": 24,
    "openalex": "https://openalex.org/W2155809738",
@@ -1986,7 +1986,7 @@
    "issue": "9",
    "pages": "1436–1444",
    "oa_url": null,
-   "cited_by": 33,
+   "cited_by": 32,
    "openalex": "https://openalex.org/W2119309942",
    "source": "orcid+openalex"
   },
@@ -2021,7 +2021,7 @@
    "issue": "6",
    "pages": "2411–2429",
    "oa_url": "https://doi.org/10.1111/nph.19772",
-   "cited_by": 108,
+   "cited_by": 109,
    "openalex": "https://openalex.org/W4395460720",
    "source": "openalex"
   },
@@ -2075,7 +2075,7 @@
     "Aingorn Chaiyes",
     "Chatchawan Jantasuriyarat",
     "Visarut Chailertlit",
-    "‪Warong Suksavate",
+    "Warong Suksavate",
     "Jumaporn Sonongbua",
     "Jiraboon Prasanpan",
     "Sunchai Payungporn",
@@ -2153,7 +2153,7 @@
    "issue": null,
    "pages": "789573–789573",
    "oa_url": "https://www.frontiersin.org/articles/10.3389/fgene.2022.789573/pdf",
-   "cited_by": 28,
+   "cited_by": 24,
    "openalex": "https://openalex.org/W4210420868",
    "source": "openalex"
   },
@@ -2183,7 +2183,7 @@
     "Chatchawan Jantasuriyarat",
     "Sahabhop Dokkaew",
     "Visarut Chailertlit",
-    "‪Warong Suksavate",
+    "Warong Suksavate",
     "Jumaporn Sonongbua",
     "Jiraboon Prasanpan",
     "Sunchai Payungporn",
@@ -2199,7 +2199,7 @@
    "volume": "116",
    "issue": "4",
    "pages": "110868–110868",
-   "oa_url": "https://doi.org/10.1016/j.ygeno.2024.110868",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0888754324000892/pdf",
    "cited_by": 14,
    "openalex": "https://openalex.org/W4398785625",
    "source": "openalex"
@@ -2231,7 +2231,7 @@
     "Aingorn Chaiyes",
     "Chatchawan Jantasuriyarat",
     "Visarut Chailertlit",
-    "‪Warong Suksavate",
+    "Warong Suksavate",
     "Jumaporn Sonongbua",
     "Witsanu Srimai",
     "Sunchai Payungporn",
@@ -2284,7 +2284,7 @@
     "Aingorn Chaiyes",
     "Nattakan Ariyaraphong",
     "Wongsathit Wongloet",
-    "‪Warong Suksavate",
+    "Warong Suksavate",
     "Chadaphon Thatukan",
     "Nichakorn Kumnan",
     "Thitipong Panthum",
@@ -2316,7 +2316,7 @@
     "Sangsan Phumsathan",
     "Kittisak Thongwijit",
     "Achara Simcharoen",
-    "‪Warong Suksavate",
+    "Warong Suksavate",
     "Ekaphan Kraichak",
     "Andaman Chankhao",
     "Nantachai Pongpattananurak"
@@ -2484,7 +2484,7 @@
     "Aingorn Chaiyes",
     "Chatchawan Jantasuriyarat",
     "Visarut Chailertlit",
-    "‪Warong Suksavate",
+    "Warong Suksavate",
     "Jumaporn Sonongbua",
     "Jiraboon Prasanpan",
     "Sunchai Payungporn",
@@ -2558,6 +2558,25 @@
    "source": "openalex"
   },
   {
+   "title": "Integrative approaches to a revision of the liverwort in genus Aneura (Aneuraceae, Marchantiophyta) from Thailand",
+   "year": 2023,
+   "venue": "PeerJ",
+   "doi": "10.7717/peerj.16284",
+   "type": "article",
+   "authors": [
+    "Nopparat Anantaprayoon",
+    "Passorn Wonnapinij",
+    "Ekaphan Kraichak"
+   ],
+   "volume": "11",
+   "issue": null,
+   "pages": "e16284–e16284",
+   "oa_url": "https://peerj.com/articles/16284.pdf",
+   "cited_by": 3,
+   "openalex": "https://openalex.org/W4387905110",
+   "source": "openalex"
+  },
+  {
    "title": "Concerted and Independent Evolution of Control Regions 1 and 2 of Water Monitor Lizards (Varanus salvator macromaculatus) and Different Phylogenetic Informative Markers",
    "year": 2022,
    "venue": "Animals",
@@ -2607,7 +2626,7 @@
     "Aingorn Chaiyes",
     "Chatchawan Jantasuriyarat",
     "Visarut Chailertlit",
-    "‪Warong Suksavate",
+    "Warong Suksavate",
     "Jumaporn Sonongbua",
     "Kyudong Han",
     "Prapansak Srisapoome",
@@ -2636,25 +2655,6 @@
    "source": "openalex"
   },
   {
-   "title": "Integrative approaches to a revision of the liverwort in genus Aneura (Aneuraceae, Marchantiophyta) from Thailand",
-   "year": 2023,
-   "venue": "PeerJ",
-   "doi": "10.7717/peerj.16284",
-   "type": "article",
-   "authors": [
-    "Nopparat Anantaprayoon",
-    "Passorn Wonnapinij",
-    "Ekaphan Kraichak"
-   ],
-   "volume": "11",
-   "issue": null,
-   "pages": "e16284–e16284",
-   "oa_url": "https://peerj.com/articles/16284.pdf",
-   "cited_by": 2,
-   "openalex": "https://openalex.org/W4387905110",
-   "source": "openalex"
-  },
-  {
    "title": "Potential Assessment of Apis Bees Pollinators for Agricultural Ecosystem Services of Thailand",
    "year": 2024,
    "venue": "Thai Forest Ecological Research Journal",
@@ -2669,7 +2669,7 @@
    ],
    "volume": "8",
    "issue": "1",
-   "pages": null,
+   "pages": "385–404",
    "oa_url": "https://kuojs.lib.ku.ac.th/index.php/tferj/article/download/6084/2935",
    "cited_by": 1,
    "openalex": "https://openalex.org/W4400054714",
@@ -2770,7 +2770,7 @@
    ],
    "volume": "40",
    "issue": "3",
-   "pages": null,
+   "pages": "367–375",
    "oa_url": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/261348/179029",
    "cited_by": 0,
    "openalex": "https://openalex.org/W7215402635",
