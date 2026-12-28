@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "orcid": "0000-0002-8437-2180",
   "n_orcid": 78,
   "n_openalex": 113
@@ -23,9 +23,9 @@
     "Worapong Singchat",
     "Kornsorn Srikulnath"
    ],
-   "volume": null,
-   "issue": null,
-   "pages": "voag103",
+   "volume": "39",
+   "issue": "12",
+   "pages": "1574–1591",
    "oa_url": null,
    "cited_by": 0,
    "openalex": "https://openalex.org/W7220386285",
@@ -347,7 +347,7 @@
   {
    "title": "Cell wall polysaccharides determine cooking quality in cassava roots",
    "year": 2024,
-   "venue": "Plants People Planet",
+   "venue": "Plants, People, Planet",
    "doi": "10.1002/ppp3.10558",
    "type": "article",
    "authors": [
@@ -662,7 +662,7 @@
    "issue": "4",
    "pages": "725",
    "oa_url": "https://www.mdpi.com/1999-4907/14/4/725/pdf?version=1680340000",
-   "cited_by": 9,
+   "cited_by": 10,
    "openalex": "https://openalex.org/W4362579675",
    "source": "orcid+openalex"
   },
@@ -1235,7 +1235,7 @@
    "issue": null,
    "pages": "233–249",
    "oa_url": null,
-   "cited_by": 84,
+   "cited_by": 85,
    "openalex": "https://openalex.org/W2891455473",
    "source": "orcid+openalex"
   },
@@ -1276,7 +1276,7 @@
    "issue": "1",
    "pages": "2297–2297",
    "oa_url": "https://www.nature.com/articles/s41598-017-02477-7.pdf",
-   "cited_by": 34,
+   "cited_by": 35,
    "openalex": "https://openalex.org/W2616459592",
    "source": "orcid+openalex"
   },
@@ -1685,7 +1685,7 @@
    "authors": [
     "Conrad L. Schoch",
     "Barbara Robbertse",
-    "Vincent Robert",
+    "Vincent A. R. G. Robert",
     "Duong Vu",
     "Gianluigi Cardinali",
     "László Irinyi",
@@ -1788,7 +1788,7 @@
    "issue": "0",
    "pages": "bau061–bau061",
    "oa_url": "https://academic.oup.com/database/article-pdf/doi/10.1093/database/bau061/17472787/bau061.pdf",
-   "cited_by": 456,
+   "cited_by": 457,
    "openalex": "https://openalex.org/W1993679825",
    "source": "orcid+openalex"
   },
@@ -2021,7 +2021,7 @@
    "issue": "6",
    "pages": "2411–2429",
    "oa_url": "https://doi.org/10.1111/nph.19772",
-   "cited_by": 111,
+   "cited_by": 113,
    "openalex": "https://openalex.org/W4395460720",
    "source": "openalex"
   },
@@ -2044,7 +2044,7 @@
    "issue": null,
    "pages": "1476033",
    "oa_url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2025.1476033/pdf",
-   "cited_by": 14,
+   "cited_by": 15,
    "openalex": "https://openalex.org/W4408135165",
    "source": "openalex"
   },
@@ -2558,25 +2558,6 @@
    "source": "openalex"
   },
   {
-   "title": "Integrative approaches to a revision of the liverwort in genus Aneura (Aneuraceae, Marchantiophyta) from Thailand",
-   "year": 2023,
-   "venue": "PeerJ",
-   "doi": "10.7717/peerj.16284",
-   "type": "article",
-   "authors": [
-    "Nopparat Anantaprayoon",
-    "Passorn Wonnapinij",
-    "Ekaphan Kraichak"
-   ],
-   "volume": "11",
-   "issue": null,
-   "pages": "e16284–e16284",
-   "oa_url": "https://peerj.com/articles/16284.pdf",
-   "cited_by": 3,
-   "openalex": "https://openalex.org/W4387905110",
-   "source": "openalex"
-  },
-  {
    "title": "Concerted and Independent Evolution of Control Regions 1 and 2 of Water Monitor Lizards (Varanus salvator macromaculatus) and Different Phylogenetic Informative Markers",
    "year": 2022,
    "venue": "Animals",
@@ -2601,6 +2582,25 @@
    "oa_url": "https://doi.org/10.3390/ani12020148",
    "cited_by": 4,
    "openalex": "https://openalex.org/W4206245628",
+   "source": "openalex"
+  },
+  {
+   "title": "Integrative approaches to a revision of the liverwort in genus Aneura (Aneuraceae, Marchantiophyta) from Thailand",
+   "year": 2023,
+   "venue": "PeerJ",
+   "doi": "10.7717/peerj.16284",
+   "type": "article",
+   "authors": [
+    "Nopparat Anantaprayoon",
+    "Passorn Wonnapinij",
+    "Ekaphan Kraichak"
+   ],
+   "volume": "11",
+   "issue": null,
+   "pages": "e16284–e16284",
+   "oa_url": "https://peerj.com/articles/16284.pdf",
+   "cited_by": 3,
+   "openalex": "https://openalex.org/W4387905110",
    "source": "openalex"
   },
   {
